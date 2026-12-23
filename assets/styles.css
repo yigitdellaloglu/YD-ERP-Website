@@ -377,6 +377,24 @@ td.n, th.n { text-align: right; font-family: var(--mono); }
 .field--area { height: auto; min-height: 96px; border-radius: 18px; padding-top: 14px; padding-bottom: 14px; resize: vertical; font-family: inherit; line-height: 1.5; }
 .form__actions { display: flex; flex-wrap: wrap; gap: 12px; }
 
+/* ---------- Hangi işletme için (temsilî fotoğraflar, siyah-beyaz; üzerine gelince renklenir) ---------- */
+.band { position: relative; margin: 0 0 clamp(36px, 5vw, 64px); border-radius: 14px; overflow: hidden; border: 1px solid var(--line); }
+.band img { display: block; width: 100%; height: auto; aspect-ratio: 5 / 2; object-fit: cover; filter: grayscale(1) contrast(1.08) brightness(.82); }
+.band figcaption { position: absolute; left: 16px; bottom: 14px; padding: 6px 10px; border-radius: 999px; background: rgba(5,5,5,.72); color: var(--fg); font: 500 .74rem/1 var(--mono); backdrop-filter: blur(6px); }
+.bizs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(36px, 4vw, 56px) clamp(24px, 3vw, 40px); }
+.biz { display: grid; gap: 12px; align-content: start; }
+.biz__img { margin: 0 0 6px; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); background: var(--panel); }
+.biz__img img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; filter: grayscale(1) contrast(1.06) brightness(.9); transform: scale(1.001); transition: filter .5s var(--ease-out), transform .7s var(--ease-out); }
+@media (hover: hover) {
+  .biz:hover .biz__img img { filter: grayscale(0) contrast(1) brightness(1); transform: scale(1.03); }
+}
+.biz h3 { font-size: 1.35rem; font-variation-settings: "wdth" 110; }
+.biz p { margin: 0; color: var(--mute); }
+.biz p .mono { color: var(--fg); font-size: .9em; }
+.biz__tags { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.biz__tags li { padding: 5px 10px; border: 1px solid var(--line-strong); border-radius: 999px; font: 500 .74rem/1.2 var(--mono); color: var(--fg); }
+.credit { margin: clamp(32px, 4vw, 48px) 0 0; color: var(--mute); font-size: .85rem; }
+
 /* ---------- Duyarlı ---------- */
 @media (max-width: 1080px) {
   .nav__links { display: none; }
@@ -392,7 +410,8 @@ td.n, th.n { text-align: right; font-family: var(--mono); }
   .mods__caption { left: var(--gutter); }
   .mod { min-height: 0; padding-block: 48px; }
   .extras, .steps, .edoc, .demo__grid, .dl__grid, .faq-grid { grid-template-columns: minmax(0, 1fr); }
-  .feats, .feats--four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .feats, .feats--four, .bizs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .band img { aspect-ratio: 16 / 9; }
   .shots__tabs { overflow-x: auto; flex-wrap: nowrap; scrollbar-width: none; margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); }
   .bubble { position: relative; right: auto; bottom: auto; margin: -28px 0 0 auto; }
   .foot__top { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -414,7 +433,7 @@ td.n, th.n { text-align: right; font-family: var(--mono); }
   .foot { padding-bottom: 96px; }
   .dl__primary .btn { width: 100%; }
   .eitem { grid-template-columns: minmax(0, 1fr); gap: 4px; }
-  .feats, .feats--four { grid-template-columns: minmax(0, 1fr); }
+  .feats, .feats--four, .bizs { grid-template-columns: minmax(0, 1fr); }
   .hero__cta .btn { width: 100%; }
   .form__actions .btn { width: 100%; }
   .specs div { grid-template-columns: minmax(0, 1fr); gap: 2px; }

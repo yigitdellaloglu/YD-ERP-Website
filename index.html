@@ -96,6 +96,7 @@
           <button type="button" role="tab" aria-selected="false" aria-controls="shot-panel" data-shot="stok-durumu" data-cap="Stok durumu: depo depo miktarlar, ortalama maliyet, stok değeri ve kritik seviyedeki ürünler.">Stok</button>
           <button type="button" role="tab" aria-selected="false" aria-controls="shot-panel" data-shot="veresiye" data-cap="Veresiye takibi: kim ne kadar borçlu, en eski borç kaç günlük, son tahsilat ne zaman.">Veresiye</button>
           <button type="button" role="tab" aria-selected="false" aria-controls="shot-panel" data-shot="kar-zarar" data-cap="Kâr/zarar ve nakit akışı: dönemin net kârı ve 30 gün sonra kasanızda olması beklenen para, çekler dahil.">Kâr / zarar</button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="shot-panel" data-shot="yaslandirma" data-cap="Borç / alacak yaşlandırma: hangi müşterinin borcu kaç gündür açık, hangi tedarikçiye ne kadar borcunuz var; 0–30, 31–60, 61–90 ve 90+ gün.">Yaşlandırma</button>
         </div>
         <figure class="shot" id="shot-panel" role="tabpanel">
           <div class="shot__frame">
@@ -158,6 +159,58 @@
           <p class="mods__caption">Aktif katman: <b id="mods-cap">Teklif &amp; Sipariş</b></p>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section class="sec" id="isletmeler" aria-labelledby="biz-h" style="border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec__head">
+        <h2 id="biz-h">Dükkânınız ne satıyorsa.</h2>
+        <p class="lede">YD ERP tek bir sektör için yazılmadı. Barkodla satış yapan, veresiye tutan, depodan mal çıkaran, çek alan her işletmenin günlük işi aynı ekranlardan yürür. Birkaç örnek:</p>
+      </div>
+      <figure class="band">
+        <img src="assets/img/foto/carsi.jpg" width="1800" height="720" alt="Kapalıçarşı’da kalabalık bir koridor ve iki yanda dükkânlar" loading="lazy" decoding="async">
+        <figcaption>Kapalıçarşı, İstanbul</figcaption>
+      </figure>
+      <div class="bizs">
+          <article class="biz">
+            <figure class="biz__img"><img src="assets/img/foto/market.jpg" width="960" height="720" alt="Ürünlerle dolu market rafları, yukarıdan görünüm" loading="lazy" decoding="async"></figure>
+            <h3>Market ve bakkal</h3>
+            <p>Akşamüstü kasada kuyruk var. Barkodu okutursunuz; <span class="mono">3*barkod</span> ile adet girer, F2 ile ödemeyi alırsınız. Veresiye alan komşuyu seçtiğiniz anda borcu ve vadesi geçen tutar ekranda; defter tutmanıza gerek kalmaz.</p>
+            <ul class="biz__tags" aria-label="En çok kullanılan bölümler"><li>Hızlı satış</li><li>Veresiye</li><li>Kritik stok</li></ul>
+          </article>
+          <article class="biz">
+            <figure class="biz__img"><img src="assets/img/foto/hirdavat.jpg" width="960" height="720" alt="Raflarında alet ve malzeme dolu eski bir hırdavat dükkânı" loading="lazy" decoding="async"></figure>
+            <h3>Hırdavat ve yapı malzemesi</h3>
+            <p>Vida, dübel, musluk, boya: binlerce küçük kalem, çoğu barkodsuz gelir. Etiketini kendiniz basarsınız. Ustaya ayrı, perakendeye ayrı fiyat listesi tutarsınız; zam geldiğinde fiyatları yüzdeyle toplu güncellersiniz. Müteahhitten alınan çek portföyde vadesini bekler.</p>
+            <ul class="biz__tags" aria-label="En çok kullanılan bölümler"><li>Barkod etiketi</li><li>Fiyat listeleri</li><li>Çek / senet</li></ul>
+          </article>
+          <article class="biz">
+            <figure class="biz__img"><img src="assets/img/foto/toptan.jpg" width="960" height="720" alt="Depoda forkliftle paletli koli taşıyan çalışan" loading="lazy" decoding="async"></figure>
+            <h3>Toptancı ve dağıtım</h3>
+            <p>Bayiye teklif verirsiniz, onaylanınca siparişe döner. Mal depodan çıkarken sevk irsaliyesi kesilir; ay sonunda irsaliyeler tek satış belgesinde toplanır. Hangi bayinin borcu 60 günü geçti, yaşlandırma raporu söyler.</p>
+            <ul class="biz__tags" aria-label="En çok kullanılan bölümler"><li>Teklif → sipariş → irsaliye</li><li>Çoklu depo</li><li>Yaşlandırma</li></ul>
+          </article>
+          <article class="biz">
+            <figure class="biz__img"><img src="assets/img/foto/servis.jpg" width="960" height="720" alt="Tamir için parçalarına ayrılmış bir fotoğraf makinesi ve aletler" loading="lazy" decoding="async"></figure>
+            <h3>Teknik servis</h3>
+            <p>Cihazı teslim alırken arıza kaydını açar, servis fişini yazdırıp müşteriye verirsiniz. Değişen parçalar ve işçilik fişe eklenir. Cihaz hazır olunca fişi WhatsApp’tan gönderir, teslimde ödemeyi kasaya alırsınız.</p>
+            <ul class="biz__tags" aria-label="En çok kullanılan bölümler"><li>Servis fişi</li><li>WhatsApp</li><li>Kasa</li></ul>
+          </article>
+          <article class="biz">
+            <figure class="biz__img"><img src="assets/img/foto/kirtasiye.jpg" width="960" height="720" alt="Kırtasiye dükkânında renk renk dizilmiş kâğıt ve dosyalar" loading="lazy" decoding="async"></figure>
+            <h3>Kırtasiye ve oyuncak</h3>
+            <p>Okullar açılırken kuyruk kapıya kadar uzar. Hızlı satış ekranı kısayollarla çalışır; ürün listesi stok durumuna göre yeşil, sarı, kırmızı görünür. Sezon bitince rafları barkodla sayar, farkları tek tıkla düzeltirsiniz.</p>
+            <ul class="biz__tags" aria-label="En çok kullanılan bölümler"><li>Hızlı satış</li><li>Stok sayımı</li><li>Excel’den aktarma</li></ul>
+          </article>
+          <article class="biz">
+            <figure class="biz__img"><img src="assets/img/foto/aktar.jpg" width="960" height="720" alt="Raflarda kavanozlarla dizili çay ve baharatlar" loading="lazy" decoding="async"></figure>
+            <h3>Aktar, kuruyemiş ve şarküteri</h3>
+            <p>Kapıdan gelene perakende, lokanta ve kafelere toptan satarsınız. Müşteriye özel fiyat listesi doğru fiyatı satıra kendisi getirir. Ay sonunda lokantanın ekstresini PDF yapıp bakiyesiyle birlikte WhatsApp’tan gönderirsiniz.</p>
+            <ul class="biz__tags" aria-label="En çok kullanılan bölümler"><li>Fiyat listeleri</li><li>Cari ekstre</li><li>WhatsApp</li></ul>
+          </article>
+      </div>
+      <p class="credit">Fotoğraflar temsilidir; sektörleri anlatmak için kullanılmıştır, YD ERP müşterilerini göstermez. Kaynak: Pexels.</p>
     </div>
   </section>
 
@@ -382,6 +435,7 @@
         <ul>
           <li><a href="#ekranlar">Ekranlar</a></li>
           <li><a href="#moduller">Modüller</a></li>
+          <li><a href="#isletmeler">Hangi işletme için</a></li>
           <li><a href="#ozellikler">Özellikler</a></li>
           <li><a href="#sss">Sık sorulanlar</a></li>
           <li><a href="#indir">İndir</a></li>
@@ -496,6 +550,8 @@
       <p>Bu web sitesini kullanarak aşağıdaki şartları kabul etmiş olursunuz.</p>
       <h3>İçerik</h3>
       <p>Sitedeki bilgiler YD ERP'yi tanıtmak amacıyla sunulur. Ekran görüntülerinde ve örneklerde yer alan işletme ve kişi adları, belge numaraları ve tutarlar örnek veridir; gerçek kişi veya kurumlara ait değildir.</p>
+      <h3>Fotoğraflar</h3>
+      <p>“Hangi işletme için” bölümündeki fotoğraflar Pexels lisansıyla kullanılan temsilî görsellerdir; fotoğraflardaki kişi ve işletmeler YD ERP müşterisi değildir.</p>
       <h3>Fikri mülkiyet</h3>
       <p>YD ERP adı, logosu, site tasarımı ve içerikleri YDev'e aittir. İzin alınmadan kopyalanamaz, çoğaltılamaz veya ticari amaçla kullanılamaz.</p>
       <h3>Uygulama kullanımı</h3>
